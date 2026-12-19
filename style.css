@@ -359,6 +359,9 @@ footer {
 .dark-mode .btn {
   background-color: #404040;
 }
+.dark-mode .profile-image {
+  border-color: #404040;
+}
 
 .dark-mode .btn:hover {
   background-color: #525252;
