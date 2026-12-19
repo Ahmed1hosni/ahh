@@ -35,23 +35,43 @@ function showSkill(skill) {
 }
 
 // ===== Optional feature 4: Contact form validation =====
+// ===== Optional feature 4: Contact form =====
 const form = document.querySelector("#contact-form");
 const nameInput = document.querySelector("#user-name");
 const emailInput = document.querySelector("#user-email");
 const messageInput = document.querySelector("#user-message");
 const formStatus = document.querySelector("#form-status");
-form.addEventListener("submit", function (event) {
+
+form.addEventListener("submit", async function (event) {
   event.preventDefault();
+
   if (nameInput.value.trim() === "" ||
       emailInput.value.trim() === "" ||
       messageInput.value.trim() === "") {
     formStatus.textContent = "Please fill in every field.";
-  } else if (!emailInput.checkValidity()) {
+    return;
+  }
+  if (!emailInput.checkValidity()) {
     formStatus.textContent = "Please enter a valid email.";
-  } else {
-    formStatus.textContent = "Thank you, " + nameInput.value + "! Demo only.";
-    nameInput.value = "";
-    emailInput.value = "";
-    messageInput.value = "";
+    return;
+  }
+
+  formStatus.textContent = "Sending...";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    });
+
+    if (response.ok) {
+      formStatus.textContent = "Thank you, " + nameInput.value + "! Your message was sent.";
+      form.reset();
+    } else {
+      formStatus.textContent = "Something went wrong. Please try again.";
+    }
+  } catch (error) {
+    formStatus.textContent = "Network error. Please try again.";
   }
 });
