@@ -323,9 +323,9 @@ footer {
 .dark-mode .project-card,
 .dark-mode #contact-form,
 .dark-mode .skills-list li {
-  background-color: #1e293b;
+  background-color: #171717;
   color: #e2e8f0;
-  border-color: #475569;
+  border-color: #404040;
 }
 
 .dark-mode .nav-links a {
