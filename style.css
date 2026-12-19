@@ -235,6 +235,9 @@ footer {
   flex-direction: column;
   gap: 0.75rem;
 }
+.dark-mode footer {
+  background-color: #000000;
+}
 
 .social-links {
   list-style: none;
@@ -346,7 +349,7 @@ footer {
 .dark-mode .form-group textarea {
   background-color: #0a0a0a;
   color: #e2e8f0;
-  border-color: #475569;
+  border-color: #404040;
 }
 
 .dark-mode #skill-preview,
