@@ -356,3 +356,10 @@ footer {
 .dark-mode #form-status {
   color: #93c5fd;
 }
+.dark-mode .btn {
+  background-color: #404040;
+}
+
+.dark-mode .btn:hover {
+  background-color: #525252;
+}
