@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ahh@Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+<link rel="icon" type="image/jpeg" href="../logo.jpg" />
+<link rel="apple-touch-icon" href="../logo.jpg" />
+</head>
+<body>
+
+  <header id="top">
+    <nav class="navbar">
+      <a href="#top" class="logo">ahh</a>
+      <ul class="nav-links">
+        <li><a href="#hero">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-btn" class="btn" type="button">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="container">
+      <img src="ahh.jpeg" alt="Profile portrait of Your Name" width="180" class="profile-image">
+      <h1>Hi, I'm <span class="highlight">ahh</span></h1>
+      <p>
+        I am a <strong>Frontend Web Developer</strong> passionate about building clean, accessible, and user-friendly websites.
+      </p>
+      <p id="bio-more" class="hidden"><strong>fsociety.</strong></p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Contact Me</a>
+        <button id="heading-btn" class="btn" type="button">Change heading</button>
+        <button id="bio-btn" class="btn" type="button" aria-controls="bio-more">Read More</button>
+      </div>
+    </section>
+
+    <hr>
+    <section id="skills" class="container">
+      <h2>My Skills</h2>
+      <ul class="skills-list">
+        <li tabindex="0" role="button" onclick="showSkill('HTML5')" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showSkill('HTML5'); }">HTML5</li>
+        <li tabindex="0" role="button" onclick="showSkill('CSS3')" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showSkill('CSS3'); }">CSS3</li>
+        <li tabindex="0" role="button" onclick="showSkill('JavaScript')" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showSkill('JavaScript'); }">JavaScript</li>
+        <li tabindex="0" role="button" onclick="showSkill('Git &amp; GitHub')" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showSkill('Git &amp; GitHub'); }">Git &amp; GitHub</li>
+      </ul>
+      <p id="skill-preview" aria-live="polite">Choose a skill.</p>
+    </section>
+
+    <hr>
+
+    <section id="projects" class="container">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>A semantic personal website built with clean HTML5, modern CSS3, and interactive JavaScript.</p>
+          <a href="https://root-phi-two.vercel.app/" target="_blank" class="project-link">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Restaurant Landing Page</h3>
+          <p>A structured menu and reservation page organized with semantic tags, Flexbox, and accessible forms.</p>
+          <a href="https://root-phi-two.vercel.app" target="_blank" class="project-link">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Tech Workshop Guide</h3>
+          <p>An educational webpage introducing web fundamentals using clear headings and responsive cards.</p>
+          <a href="https://root-phi-two.vercel.app" target="_blank" class="project-link">View Project →</a>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+    <section id="contact" class="container">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="user-name">Full Name</label>
+          <input type="text" id="user-name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-email">Email Address</label>
+          <input type="email" id="user-email" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-message">Message</label>
+          <textarea id="user-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>© 2026 Your Name. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="https://github.com/Ahmed1hosni/portfolio" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/ahmed-hosni-00b45632a/" target="_blank">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="preview.js"></script>
+</body>
+</html>
