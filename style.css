@@ -356,13 +356,16 @@ footer {
 .dark-mode #form-status {
   color: #a3a3a3;
 }
-.dark-mode .btn {
-  background-color: #404040;
-}
+
 .dark-mode .profile-image {
   border-color: #404040;
 }
 
+.dark-mode .btn {
+  background-color: #85a9ba;
+  color: #0a0a0a;
+}
+
 .dark-mode .btn:hover {
-  background-color: #525252;
+  background-color: #9bbccb;
 }
