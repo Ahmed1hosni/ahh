@@ -347,7 +347,7 @@ footer {
 
 .dark-mode .form-group input,
 .dark-mode .form-group textarea {
-  background-color: #0a0a0a;
+  background-color: #000000;
   color: #e2e8f0;
   border-color: #404040;
 }
